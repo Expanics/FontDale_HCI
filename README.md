@@ -102,15 +102,15 @@ The newsletter form uses **5 validations without regex**:
 
 | Image | Source | Description |
 |-------|--------|-------------|
-| `hero-mall.jpg` | AI Generated (Antigravity / Google DeepMind) | Luxury mall interior with glass atrium |
-| `tenant-fashion.jpg` | AI Generated (Antigravity / Google DeepMind) | European fashion boutique interior |
-| `tenant-home.jpg` | AI Generated (Antigravity / Google DeepMind) | Home goods store with artisan lighting |
-| `tenant-dining.jpg` | AI Generated (Antigravity / Google DeepMind) | French bistro with candlelight dining |
-| `tenant-jewelry.jpg` | AI Generated (Antigravity / Google DeepMind) | Fine jewelry display on dark velvet |
-| `tenant-cafe.jpg` | AI Generated (Antigravity / Google DeepMind) | Modern cafe and wine bar interior |
-| `tenant-books.svg` | AI Generated (Antigravity / SVG illustration) | Bookshop illustration placeholder |
-| `about-mall.svg` | AI Generated (Antigravity / SVG illustration) | Mall exterior illustration placeholder |
-| `founder.svg` | AI Generated (Antigravity / SVG illustration) | Founder portrait illustration placeholder |
+| `hero-mall.jpg` | [Unsplash — @heidi_fin](https://unsplash.com/photos/2TLREZi7pFo) | Luxury shopping mall interior with glass atrium |
+| `tenant-fashion.jpg` | [Unsplash — @chrislawton](https://unsplash.com/photos/5IHz5WhosQE) | Minimal clothing rack display in boutique |
+| `tenant-home.jpg` | [Unsplash — @spacejoy](https://unsplash.com/photos/IH7wPsjwomc) | Modern home decor and furnishings |
+| `tenant-dining.jpg` | [Unsplash — @jaywennington](https://unsplash.com/photos/N_Y88TWmGwA) | Fine dining table setting with gourmet food |
+| `tenant-jewelry.jpg` | [Unsplash — @sabrinaringquist](https://unsplash.com/photos/NWMhm1VXbYE) | Gold jewelry and ring display |
+| `tenant-cafe.jpg` | [Unsplash — @nate_dumlao](https://unsplash.com/photos/oUSKEGYhMB4) | Cozy cafe interior with warm lighting |
+| `tenant-books.jpg` | [Unsplash — @alfonsmc10](https://unsplash.com/photos/Uf-c4u1usFQ) | Library bookshelf with classic books |
+| `about-mall.jpg` | [Unsplash — @marcusgibb](https://unsplash.com/photos/P4jRJYN33wE) | Modern shopping mall interior |
+| `founder.jpg` | [Unsplash — @austindistel](https://unsplash.com/photos/7uoMmzPd2JA) | Professional businessman in suit |
 
 ---
 

@@ -1,8 +1,3 @@
-/* =====================================================
-   FontDale — Newsletter Form Controller
-   5 JavaScript Validations (NO regex used)
-   ===================================================== */
-
 document.addEventListener('DOMContentLoaded', function () {
   var form = document.getElementById('newsletterForm');
 
@@ -157,8 +152,31 @@ document.addEventListener('DOMContentLoaded', function () {
         frequency: frequency,
       });
 
-      // Show success message
-      alert('Thank you for subscribing to FontDale updates!');
+      // Show success modal
+      var modal = document.getElementById('successModal');
+      if (modal) {
+        modal.classList.add('is-visible');
+
+        // Auto-close after 3 seconds
+        setTimeout(function () {
+          modal.classList.remove('is-visible');
+        }, 3000);
+
+        // Close on overlay click
+        modal.addEventListener('click', function (ev) {
+          if (ev.target === modal) {
+            modal.classList.remove('is-visible');
+          }
+        });
+
+        // Close on button click
+        var closeBtn = document.getElementById('modalCloseBtn');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            modal.classList.remove('is-visible');
+          });
+        }
+      }
 
       // Reset form
       form.reset();

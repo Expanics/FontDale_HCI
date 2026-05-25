@@ -1,8 +1,3 @@
-/* =====================================================
-   FontDale — Navigation Controller
-   Handles: active link highlighting, hamburger toggle
-   ===================================================== */
-
 document.addEventListener('DOMContentLoaded', function () {
   // ---- Active Link Highlighting ----
   var navLinks = document.querySelectorAll('.header__nav-link');

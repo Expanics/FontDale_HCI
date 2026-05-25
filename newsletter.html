@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Subscribe to FontDale's newsletter for curated updates on fashion, dining, events, and promotions.">
+  <meta name="description"
+    content="Subscribe to FontDale's newsletter for curated updates on fashion, dining, events, and promotions.">
   <title>Newsletter — FontDale</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
 
   <!-- Header -->
@@ -116,6 +119,21 @@
     </section>
   </main>
 
+  <!-- Success Modal -->
+  <div class="success-modal" id="successModal">
+    <div class="success-modal__card">
+      <div class="success-modal__icon">
+        <svg class="success-modal__checkmark" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle class="success-modal__circle" cx="26" cy="26" r="24" stroke="#B8935A" stroke-width="2" fill="none"/>
+          <path class="success-modal__check" d="M14 27 L22 35 L38 19" stroke="#B8935A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h2 class="success-modal__title">Subscribed Successfully!</h2>
+      <p class="success-modal__text">Thank you for subscribing to FontDale updates. We'll keep you in the loop!</p>
+      <button class="success-modal__btn" id="modalCloseBtn">Close</button>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="footer__inner">
@@ -147,4 +165,5 @@
   <script src="js/nav.js"></script>
   <script src="js/newsletter.js"></script>
 </body>
+
 </html>
